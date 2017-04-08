@@ -18,14 +18,14 @@ USERS LIST IN DATABASE
 
 ![](https://github.com/Sansowj24/ASE-assignment10/blob/master/documentation/4.PNG)
 
-DELETING ONE OF THE USER RECORDS
+DELETING LAST USER RECORD
 
 ![](https://github.com/Sansowj24/ASE-assignment10/blob/master/documentation/5.PNG)
 
-UPDATED USER LIST AND UPDATING DETAILS OF ONE OF THE USER RECORDS
+UPDATED USER LIST AND UPDATING LASTNAME OF THE FIRST USER 
 
 ![](https://github.com/Sansowj24/ASE-assignment10/blob/master/documentation/6.PNG)
 
-UPDATED USER DETAILS OF ONE OF THE USER RECORDS
+UPDATED LASTNAME OF THE FIRST USER
 
 ![](https://github.com/Sansowj24/ASE-assignment10/blob/master/documentation/7.PNG)
