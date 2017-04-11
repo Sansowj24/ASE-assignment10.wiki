@@ -2,6 +2,14 @@
 SOWJANYA POLEPALLY
 CLASS ID: 73
 
+AWS DEPLOY
+
+![](https://github.com/Sansowj24/ASE-assignment10/blob/master/documentation/Aws1.PNG)
+
+AWS LINK TO WAR FILE
+
+![](https://github.com/Sansowj24/ASE-assignment10/blob/master/documentation/Aws2.PNG)
+
 SIGNUP PAGE
 
 ![](https://github.com/Sansowj24/ASE-assignment10/blob/master/documentation/1.PNG)
